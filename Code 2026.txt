@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chúc mừng năm mới 2026</title>
+  <script>
+    window.onload = function () {
+      alert("🎉 Chúc mừng năm mới 2026 🎉\n\nNhiều sức khỏe, vui vẻ, bình an!");
+    };
+  </script>
+</head>
+<body>
+  <h2> 🧨🧨Chúc mừng năm mới 2026 🧨🧨</h2>
+  <p>Nhiều sức khỏe, vui vẻ, bình an nhá 😉😉😉!!</p>
+</body>
+</html>
